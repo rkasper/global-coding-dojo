@@ -48,7 +48,7 @@ Join us online for a session of mob programming, TDD, and AI-assisted coding!
 
 Join us online for a session of mob programming, TDD, and AI-assisted coding!
 
-📝 **Registration opens soon**
+📝 **[Register on Eventbrite](https://www.eventbrite.com/e/global-coding-dojo-tickets-1114576240539)**
 
 **Come prepared:**
 - 📹 **[Zoom](https://zoom.us/download)** - Cameras on! We value high-bandwidth communication through facial expressions and body language
