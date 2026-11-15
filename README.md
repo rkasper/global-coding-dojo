@@ -31,18 +31,6 @@
 
 ## Upcoming Events
 
-### 2026-11-11
-**Wednesday, November 11 | Online**
-
-Join us online for a session of mob programming, TDD, and AI-assisted coding!
-
-📝 **[Register on Eventbrite](https://www.eventbrite.com/e/global-coding-dojo-tickets-1114576240539)**
-
-**Come prepared:**
-- 📹 **[Zoom](https://zoom.us/download)** - Cameras on! We value high-bandwidth communication through facial expressions and body language
-- 🤝 **[Visual Studio Code](https://code.visualstudio.com/) with [Live Share](https://visualstudio.microsoft.com/services/live-share/)** for real-time collaboration
-- ⏱️ **Mob timer** - We'll use https://mobtime.hadrienmp.fr (inspired by [Paris Coding Dojo](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io))
-
 ### 2026-12-09
 **Wednesday, December 9 | Online**
 
@@ -55,7 +43,26 @@ Join us online for a session of mob programming, TDD, and AI-assisted coding!
 - 🤝 **[Visual Studio Code](https://code.visualstudio.com/) with [Live Share](https://visualstudio.microsoft.com/services/live-share/)** for real-time collaboration
 - ⏱️ **Mob timer** - We'll use https://mobtime.hadrienmp.fr (inspired by [Paris Coding Dojo](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io))
 
+### 2027-01-13
+**Wednesday, January 13 | Online**
+
+Join us online for a session of mob programming, TDD, and AI-assisted coding!
+
+📝 **Registration opens soon**
+
+**Come prepared:**
+- 📹 **[Zoom](https://zoom.us/download)** - Cameras on! We value high-bandwidth communication through facial expressions and body language
+- 🤝 **[Visual Studio Code](https://code.visualstudio.com/) with [Live Share](https://visualstudio.microsoft.com/services/live-share/)** for real-time collaboration
+- ⏱️ **Mob timer** - We'll use https://mobtime.hadrienmp.fr (inspired by [Paris Coding Dojo](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io))
+
 ## Past Events
+
+### 2026-11-11
+- 5 of us attended, online.
+- We picked our kata by dot-voting, and the winning idea was a tool for dot-voting. Claude wrote the kata on the spot: [Dot Vote](2026-11-11/).
+- We built it in TypeScript/Deno with TDD: counting the X's after each idea (but not the x in a word, like "extension") (Level 1), tallying votes and declaring a winner, ties included (Level 2), and ranked choice with instant runoff (Level 3). Then we wrapped it in a command-line tool, a web page, and our first VS Code extension. 46 passing tests!
+- Afterward, Richard turned it into a real site: [TallyHo](https://tallyho.awesomelab.org). Dot voting or ranked choice, anonymous, and it forgets everything within a day.
+- We had fun!
 
 ### 2026-10-14
 - 7 of us attended, online.
