@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mob Timer — Level 1</title>
+<style>
+  :root { --bg: #10141c; --panel: #1a2030; --text: #e8ecf4; --muted: #8b93a7; --accent: #4fd1a5; --error: #f56565; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); display: flex; justify-content: center; }
+  main { width: min(640px, 100%); padding: 24px; }
+  h1 { font-size: 1.2rem; color: var(--muted); margin: 0 0 16px; }
+  .panel { background: var(--panel); border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+  label { display: block; color: var(--muted); font-size: .85rem; margin: 12px 0 4px; }
+  textarea, select, input { width: 100%; background: var(--bg); color: var(--text); border: 1px solid #2c3448; border-radius: 8px; padding: 8px 10px; font: inherit; }
+  textarea { min-height: 110px; }
+  .row { display: flex; gap: 8px; margin-top: 8px; }
+  button { background: #2c3448; color: var(--text); border: 0; border-radius: 8px; padding: 10px 16px; font: inherit; cursor: pointer; white-space: nowrap; }
+  button:hover { filter: brightness(1.2); }
+  button.primary { background: var(--accent); color: #0b1a14; font-weight: 700; }
+  .role { color: var(--muted); text-transform: uppercase; letter-spacing: .1em; font-size: .8rem; text-align: center; }
+  .driver { font-size: 3rem; font-weight: 800; text-align: center; margin: 4px 0 16px; }
+  .navigators { font-size: 1.4rem; text-align: center; margin-top: 4px; }
+  .error { color: var(--error); min-height: 1.2em; margin-top: 8px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>⏱️ Mob Timer — Level 1: Who's Driving?</h1>
+
+  <section class="panel">
+    <label for="names">People, in turn order (one per line)</label>
+    <textarea id="names">Ana
+Ben
+Cy
+Dee</textarea>
+    <label for="mode">Navigators</label>
+    <select id="mode">
+      <option value="all">all: everyone who isn't driving</option>
+      <option value="next">next: only the next driver</option>
+    </select>
+    <div class="row"><button id="create" class="primary">createMob()</button></div>
+    <div class="error" id="create-error"></div>
+  </section>
+
+  <section id="mob" class="hidden">
+    <div class="panel">
+      <div class="role">Driver</div>
+      <div class="driver" id="driver"></div>
+      <div class="role">Navigators</div>
+      <div class="navigators" id="navigators"></div>
+      <div class="row" style="justify-content:center; margin-top:16px">
+        <button id="rotate" class="primary">rotate()</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="row">
+        <input id="join-name" placeholder="Name">
+        <button id="join">join()</button>
+      </div>
+      <div class="row">
+        <input id="leave-name" placeholder="Name">
+        <button id="leave">leave()</button>
+      </div>
+      <div class="error" id="mob-error"></div>
+    </div>
+  </section>
+</main>
+
+<script type="module">
+// Everything on this page goes through the Level 1 API in mobtimer.ts:
+// createMob(), current(), rotate(), join() and leave(). Errors shown here
+// are the ones Mob throws.
+import {createMob} from "./mobtimer.ts";
+
+const $ = (id) => document.getElementById(id);
+let mob;
+
+function show() {
+  const {driver, navigators} = mob.current();
+  $("driver").textContent = driver;
+  $("navigators").textContent = navigators.join(", ");
+}
+
+// Runs one Mob call; shows its error, if any, and redraws.
+function attempt(action, errorBox) {
+  try {
+    action();
+    $(errorBox).textContent = "";
+  } catch (e) {
+    $(errorBox).textContent = e.message;
+  }
+  if (mob) show();
+}
+
+$("create").onclick = () => attempt(() => {
+  mob = createMob($("names").value.split("\n").filter((line) => line !== ""), {navigator: $("mode").value});
+  $("mob").classList.remove("hidden");
+  $("mob-error").textContent = "";
+}, "create-error");
+
+$("rotate").onclick = () => attempt(() => mob.rotate(), "mob-error");
+$("join").onclick = () => attempt(() => { mob.join($("join-name").value); $("join-name").value = ""; }, "mob-error");
+$("leave").onclick = () => attempt(() => { mob.leave($("leave-name").value); $("leave-name").value = ""; }, "mob-error");
+$("join-name").onkeydown = (e) => { if (e.key === "Enter") $("join").click(); };
+$("leave-name").onkeydown = (e) => { if (e.key === "Enter") $("leave").click(); };
+</script>
+</body>
+</html>
