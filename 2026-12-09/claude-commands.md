@@ -19,5 +19,9 @@ Type a prompt below and save the file. Claude watches this file and runs each ne
 - Interrupt the current deno server.ts process. And tell me how to interrupt a process on the command line in a VSCode terminal.
 - Ctrl-C is opening an 'Ask about commands" prompt.
 - Use mobtimer.ts in the UI and drop mobtimer.js
--commit what we have
-- 
+-commit what we have 
+- create level 2 tests
+- explain the code and suggest but do not implement playwright tests in a playwright file in python that can be deleted
+
+
+
