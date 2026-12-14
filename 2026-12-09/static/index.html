@@ -102,8 +102,8 @@ $("create").onclick = () => attempt(() => {
 }, "create-error");
 
 $("rotate").onclick = () => attempt(() => mob.rotate(), "mob-error");
-$("join").onclick = () => attempt(() => { mob.join($("join-name").value); $("join-name").value = ""; }, "mob-error");
-$("leave").onclick = () => attempt(() => { mob.leave($("leave-name").value); $("leave-name").value = ""; }, "mob-error");
+$("join").onclick = () => attempt(() => { const input = $("join-name"); mob.join(input.value); input.value = ""; }, "mob-error");
+$("leave").onclick = () => attempt(() => { const input = $("leave-name"); mob.leave(input.value); input.value = ""; }, "mob-error");
 $("join-name").onkeydown = (e) => { if (e.key === "Enter") $("join").click(); };
 $("leave-name").onkeydown = (e) => { if (e.key === "Enter") $("leave").click(); };
 </script>
