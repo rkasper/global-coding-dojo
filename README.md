@@ -31,18 +31,6 @@
 
 ## Upcoming Events
 
-### 2026-12-09
-**Wednesday, December 9 | Online**
-
-Join us online for a session of mob programming, TDD, and AI-assisted coding!
-
-📝 **[Register on Eventbrite](https://www.eventbrite.com/e/global-coding-dojo-tickets-1114576240539)**
-
-**Come prepared:**
-- 📹 **[Zoom](https://zoom.us/download)** - Cameras on! We value high-bandwidth communication through facial expressions and body language
-- 🤝 **[Visual Studio Code](https://code.visualstudio.com/) with [Live Share](https://visualstudio.microsoft.com/services/live-share/)** for real-time collaboration
-- ⏱️ **Mob timer** - We'll use https://mobtime.hadrienmp.fr (inspired by [Paris Coding Dojo](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io))
-
 ### 2027-01-13
 **Wednesday, January 13 | Online**
 
@@ -55,7 +43,26 @@ Join us online for a session of mob programming, TDD, and AI-assisted coding!
 - 🤝 **[Visual Studio Code](https://code.visualstudio.com/) with [Live Share](https://visualstudio.microsoft.com/services/live-share/)** for real-time collaboration
 - ⏱️ **Mob timer** - We'll use https://mobtime.hadrienmp.fr (inspired by [Paris Coding Dojo](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io))
 
+### 2027-02-10
+**Wednesday, February 10 | Online**
+
+Join us online for a session of mob programming, TDD, and AI-assisted coding!
+
+📝 **[Register on Eventbrite](https://www.eventbrite.com/e/global-coding-dojo-tickets-1114576240539)**
+
+**Come prepared:**
+- 📹 **[Zoom](https://zoom.us/download)** - Cameras on! We value high-bandwidth communication through facial expressions and body language
+- 🤝 **[Visual Studio Code](https://code.visualstudio.com/) with [Live Share](https://visualstudio.microsoft.com/services/live-share/)** for real-time collaboration
+- ⏱️ **Mob timer** - We'll use https://mobtime.hadrienmp.fr (inspired by [Paris Coding Dojo](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io))
+
 ## Past Events
+
+### 2026-12-09
+- 7 of us attended, online.
+- We dot-voted on kata ideas using [TallyHo](https://tallyho.awesomelab.org), the tool that grew out of last month's kata. The clear winner: build our own mob programming timer. Claude wrote the kata on the spot: [Mob Timer](2026-12-09/).
+- We built Level 1 in TypeScript/Deno: who's driving, who's navigating, rotating turns, and people joining and leaving. Claude wrote all 20 tests first and kept them red, then made them green. Then we asked it to make the code easier for humans to understand, and to explain how the parts connect.
+- Our find: we asked Claude for "a user interface" and got way more than we wanted, including buttons for features we hadn't built yet and a second, untested copy of our logic in JavaScript. So we threw it away and asked again, smaller: a UI for only the Level 1 functionality, using our tested mobtimer.ts. Ask AI for small steps, and only for what's already tested.
+- We had fun!
 
 ### 2026-11-11
 - 5 of us attended, online.

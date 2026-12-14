@@ -5,4 +5,8 @@
 - Claude Desktop extension: MCP server for Claude Desktop or API
 - Explore Hono + Deno as a TS-based back-end
 - Global Coding Dojo! website
+- Advent of Code (e.g. https://adventofcode.com/2026/day/1) (Dec 9 2026 dot vote)
+- Code a classic: a colorful Space Invaders (Dec 9 2026 dot vote)
+- Spending tracker: read your bank's CSV download and show where the money went in a colorful chart (Dec 9 2026 dot vote)
+- Map the group's shared hobbies (Dec 9 2026 dot vote)
 - ...

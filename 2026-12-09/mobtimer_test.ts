@@ -1,4 +1,4 @@
-import {assertEquals, assertThrows} from "std/assert";
+import {assertEquals, assertThrows} from "@std/assert";
 import {createMob} from "./mobtimer.ts";
 
 // Level 1 — Who's Driving?
