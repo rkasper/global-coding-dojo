@@ -32,16 +32,14 @@
 ## Upcoming Events
 
 ### 2027-01-13
-**Wednesday, January 13 | Online**
+**Wednesday, January 13 | In-person in Ciudad de México 🇲🇽 (presencial)**
 
-Join us online for a session of mob programming, TDD, and AI-assisted coding!
+Join us live in CDMX for a face-to-face dojo! Spanish-primary, English welcome.
 
-📝 **[Register on Eventbrite](https://www.eventbrite.com/e/global-coding-dojo-tickets-1114576240539)**
+📝 **[Register on Eventbrite](https://www.eventbrite.com/e/global-coding-dojo-ciudad-de-mexico-presencial-enero-2027-tickets-2007029922526)** — the exact address is shared with registrants. Please only register if you can really attend, so someone else can take your spot if your plans change.
 
 **Come prepared:**
-- 📹 **[Zoom](https://zoom.us/download)** - Cameras on! We value high-bandwidth communication through facial expressions and body language
-- 🤝 **[Visual Studio Code](https://code.visualstudio.com/) with [Live Share](https://visualstudio.microsoft.com/services/live-share/)** for real-time collaboration
-- ⏱️ **Mob timer** - We'll use https://mobtime.hadrienmp.fr (inspired by [Paris Coding Dojo](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io))
+- 🧠 Just bring an open mind and willingness to collaborate — nothing else! No laptop needed; we mob together on the big screen.
 
 ### 2027-02-10
 **Wednesday, February 10 | Online**
